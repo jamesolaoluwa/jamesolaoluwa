@@ -11,7 +11,8 @@
 - Built infrastructural cost optimization AI Agents @ LinkedIn, Worked on GPU / Triton kernels @ Microsoft for the **MAIA 200 AI** accelerator, and built a Resource orchestrator @ Dell used by thousands of engineers worldwide 
 - Google Generation Scholar, Splunk HBCU Academic Scholar, eBay x BOTB Scholar, 2x Entergy PYF Scholar, NSBE CSP Scholar, ColorStack Scholar  
 - Outside work: studying the Bible, soccer, gaming, writing
-- Side Note: Also a Frontend design and Canva expert
+  
+PS: Also a Frontend design and Canva expert
 
 ---
 
