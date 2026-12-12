@@ -6,7 +6,8 @@
 
 ## About Me
 
-- Computer Science major @ Philander Smith University (4.0 CGPA)  
+- Computer Science major @ Philander Smith University (4.0 CGPA)
+- Open-source contributor to NVIDIA CuDNN frontend & FlashInfer 
 - Built infrastructural cost optimization AI Agents @ LinkedIn, Worked on GPU / Triton kernels @ Microsoft for the **MAIA 200 AI** accelerator, and built a Resource orchestrator @ Dell used by thousands of engineers 
 - Google Generation Scholar, Splunk HBCU Academic Scholar, eBay x BOTB Scholar, 2x Entergy PYF Scholar, NSBE CSP Scholar, ColorStack Scholar  
 - Outside work: studying the Bible, soccer, gaming, writing
