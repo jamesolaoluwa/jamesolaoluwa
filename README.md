@@ -86,16 +86,6 @@ PS: Also a Frontend design and Canva expert
 
 ---
 
-## 🎧 Very Random (Spotify Listens)
-
-> I mostly listen to Christian Rap, Boom-Bap, lo-fi, and pop soundtracks.  
-> Check out what I’ve been listening to lately:
-
-[![Spotify Recently Played](https://img.shields.io/badge/Spotify-Recently_Played-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31lnocx2us57duj4zb4ujqkt4uxy
-)
-
----
-
 ## ✨ Random Dev Quote
 
 <p align="center">
